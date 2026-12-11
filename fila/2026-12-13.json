@@ -1,0 +1,328 @@
+{
+ "data": "2026-12-13",
+ "itens": [
+  {
+   "slot": "manha",
+   "titulo": "2026-12-13 09:30 Vermelho, cru e preto: 85 €.",
+   "tipo": "carrossel",
+   "pecas": [
+    "FEI-0170-vermelho",
+    "FEI-0125-cru-preto",
+    "FEI-0133-preto-branco",
+    "FEI-0066-bege"
+   ],
+   "hora": "09:30",
+   "entradas": {
+    "instagram": {
+     "channelId": "",
+     "schedulingType": "automatic",
+     "mode": "customScheduled",
+     "dueAt": "2026-12-13T09:30:00.000Z",
+     "needsApproval": false,
+     "metadata": {
+      "instagram": {
+       "type": "post",
+       "shouldShareToFeed": true
+      }
+     },
+     "assets": [
+      {
+       "image": {
+        "url": "https://raw.githubusercontent.com/lojafeirao/feirao-imagens/main/d/2026-12-13/manha-01.png"
+       }
+      },
+      {
+       "image": {
+        "url": "https://raw.githubusercontent.com/lojafeirao/feirao-imagens/main/d/2026-12-13/manha-02.png"
+       }
+      },
+      {
+       "image": {
+        "url": "https://raw.githubusercontent.com/lojafeirao/feirao-imagens/main/d/2026-12-13/manha-03.png"
+       }
+      },
+      {
+       "image": {
+        "url": "https://raw.githubusercontent.com/lojafeirao/feirao-imagens/main/d/2026-12-13/manha-04.png"
+       }
+      },
+      {
+       "image": {
+        "url": "https://raw.githubusercontent.com/lojafeirao/feirao-imagens/main/d/2026-12-13/manha-05.png"
+       }
+      }
+     ],
+     "text": "Vermelho, cru e preto: as cores do Natal num look para usar todo o inverno.\n\nO casaco vermelho de manga curta e punhos de malha custa 25 €. A camisola cru dos corações, 12,50 €. O conjunto de malha preto, camisola às riscas e calças largas, 25 €. Os botins bege com argola, 22,50 €. O look todo fica em 85 €.\n\nManda-nos mensagem e guardamos para ti. Amanhã abrimos às 9h.\n\nÁguas Santas: Rua Dom Afonso Henriques, 3350\nBaguim do Monte: Rua Estrelas de Baguim, 663\nSegunda a sexta das 9h às 19h, sábado das 9h às 12h30.\n\n#feirao #lookdodia #lookdenatal #modaportuguesa #aguassantas"
+    },
+    "facebook": {
+     "channelId": "",
+     "schedulingType": "automatic",
+     "mode": "customScheduled",
+     "dueAt": "2026-12-13T09:30:00.000Z",
+     "needsApproval": false,
+     "metadata": {
+      "facebook": {
+       "type": "post"
+      }
+     },
+     "assets": [
+      {
+       "image": {
+        "url": "https://raw.githubusercontent.com/lojafeirao/feirao-imagens/main/d/2026-12-13/manha-01.png"
+       }
+      },
+      {
+       "image": {
+        "url": "https://raw.githubusercontent.com/lojafeirao/feirao-imagens/main/d/2026-12-13/manha-02.png"
+       }
+      },
+      {
+       "image": {
+        "url": "https://raw.githubusercontent.com/lojafeirao/feirao-imagens/main/d/2026-12-13/manha-03.png"
+       }
+      },
+      {
+       "image": {
+        "url": "https://raw.githubusercontent.com/lojafeirao/feirao-imagens/main/d/2026-12-13/manha-04.png"
+       }
+      },
+      {
+       "image": {
+        "url": "https://raw.githubusercontent.com/lojafeirao/feirao-imagens/main/d/2026-12-13/manha-05.png"
+       }
+      }
+     ],
+     "text": "Vermelho, cru e preto: as cores do Natal num look para usar todo o inverno.\n\nO casaco vermelho de manga curta e punhos de malha custa 25 €. A camisola cru dos corações, 12,50 €. O conjunto de malha preto, camisola às riscas e calças largas, 25 €. Os botins bege com argola, 22,50 €. O look todo fica em 85 €.\n\nManda-nos mensagem e guardamos para ti. Amanhã abrimos às 9h.\n\nÁguas Santas: Rua Dom Afonso Henriques, 3350\nBaguim do Monte: Rua Estrelas de Baguim, 663\nSegunda a sexta das 9h às 19h, sábado das 9h às 12h30.\n\n#feirao #lookdodia #lookdenatal #modaportuguesa #aguassantas"
+    }
+   }
+  },
+  {
+   "slot": "anuncio-manha",
+   "titulo": "2026-12-13 09:31 anuncio-manha",
+   "tipo": "story",
+   "pecas": [],
+   "hora": "09:31",
+   "entradas": {
+    "instagram": {
+     "channelId": "",
+     "schedulingType": "automatic",
+     "mode": "customScheduled",
+     "dueAt": "2026-12-13T09:31:00.000Z",
+     "needsApproval": false,
+     "metadata": {
+      "instagram": {
+       "type": "story",
+       "shouldShareToFeed": false
+      }
+     },
+     "assets": [
+      {
+       "image": {
+        "url": "https://raw.githubusercontent.com/lojafeirao/feirao-imagens/main/d/2026-12-13/anuncio-manha.png"
+       }
+      }
+     ]
+    },
+    "facebook": {
+     "channelId": "",
+     "schedulingType": "automatic",
+     "mode": "customScheduled",
+     "dueAt": "2026-12-13T09:31:00.000Z",
+     "needsApproval": false,
+     "metadata": {
+      "facebook": {
+       "type": "story"
+      }
+     },
+     "assets": [
+      {
+       "image": {
+        "url": "https://raw.githubusercontent.com/lojafeirao/feirao-imagens/main/d/2026-12-13/anuncio-manha.png"
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
+   "slot": "tarde",
+   "titulo": "2026-12-13 15:00 Fato de treino a 22,50 €.",
+   "tipo": "carrossel",
+   "pecas": [
+    "FEI-0196-azul-marinho",
+    "FEI-0196-cinzento",
+    "FEI-0196-verde"
+   ],
+   "hora": "15:00",
+   "entradas": {
+    "instagram": {
+     "channelId": "",
+     "schedulingType": "automatic",
+     "mode": "customScheduled",
+     "dueAt": "2026-12-13T15:00:00.000Z",
+     "needsApproval": false,
+     "metadata": {
+      "instagram": {
+       "type": "post",
+       "shouldShareToFeed": true
+      }
+     },
+     "assets": [
+      {
+       "image": {
+        "url": "https://raw.githubusercontent.com/lojafeirao/feirao-imagens/main/d/2026-12-13/tarde-01.png"
+       }
+      },
+      {
+       "image": {
+        "url": "https://raw.githubusercontent.com/lojafeirao/feirao-imagens/main/d/2026-12-13/tarde-02.png"
+       }
+      },
+      {
+       "image": {
+        "url": "https://raw.githubusercontent.com/lojafeirao/feirao-imagens/main/d/2026-12-13/tarde-03.png"
+       }
+      },
+      {
+       "image": {
+        "url": "https://raw.githubusercontent.com/lojafeirao/feirao-imagens/main/d/2026-12-13/tarde-04.png"
+       }
+      }
+     ],
+     "text": "Para os miúdos que não param quietos, um fato de treino quentinho é prenda certa.\n\nO fato de treino com capuz custa 22,50 € e traz casaco, camisola e calças com risca. Há em azul-marinho, cinzento e verde.\n\nManda-nos mensagem com a cor e a idade e guardamos para ti.\n\nÁguas Santas: Rua Dom Afonso Henriques, 3350\nBaguim do Monte: Rua Estrelas de Baguim, 663\nSegunda a sexta das 9h às 19h, sábado das 9h às 12h30.\n\n#feirao #roupadecrianca #prendasdenatal #fatodetreino #baguimdomonte"
+    },
+    "facebook": {
+     "channelId": "",
+     "schedulingType": "automatic",
+     "mode": "customScheduled",
+     "dueAt": "2026-12-13T15:00:00.000Z",
+     "needsApproval": false,
+     "metadata": {
+      "facebook": {
+       "type": "post"
+      }
+     },
+     "assets": [
+      {
+       "image": {
+        "url": "https://raw.githubusercontent.com/lojafeirao/feirao-imagens/main/d/2026-12-13/tarde-01.png"
+       }
+      },
+      {
+       "image": {
+        "url": "https://raw.githubusercontent.com/lojafeirao/feirao-imagens/main/d/2026-12-13/tarde-02.png"
+       }
+      },
+      {
+       "image": {
+        "url": "https://raw.githubusercontent.com/lojafeirao/feirao-imagens/main/d/2026-12-13/tarde-03.png"
+       }
+      },
+      {
+       "image": {
+        "url": "https://raw.githubusercontent.com/lojafeirao/feirao-imagens/main/d/2026-12-13/tarde-04.png"
+       }
+      }
+     ],
+     "text": "Para os miúdos que não param quietos, um fato de treino quentinho é prenda certa.\n\nO fato de treino com capuz custa 22,50 € e traz casaco, camisola e calças com risca. Há em azul-marinho, cinzento e verde.\n\nManda-nos mensagem com a cor e a idade e guardamos para ti.\n\nÁguas Santas: Rua Dom Afonso Henriques, 3350\nBaguim do Monte: Rua Estrelas de Baguim, 663\nSegunda a sexta das 9h às 19h, sábado das 9h às 12h30.\n\n#feirao #roupadecrianca #prendasdenatal #fatodetreino #baguimdomonte"
+    }
+   }
+  },
+  {
+   "slot": "anuncio-tarde",
+   "titulo": "2026-12-13 15:01 anuncio-tarde",
+   "tipo": "story",
+   "pecas": [],
+   "hora": "15:01",
+   "entradas": {
+    "instagram": {
+     "channelId": "",
+     "schedulingType": "automatic",
+     "mode": "customScheduled",
+     "dueAt": "2026-12-13T15:01:00.000Z",
+     "needsApproval": false,
+     "metadata": {
+      "instagram": {
+       "type": "story",
+       "shouldShareToFeed": false
+      }
+     },
+     "assets": [
+      {
+       "image": {
+        "url": "https://raw.githubusercontent.com/lojafeirao/feirao-imagens/main/d/2026-12-13/anuncio-tarde.png"
+       }
+      }
+     ]
+    },
+    "facebook": {
+     "channelId": "",
+     "schedulingType": "automatic",
+     "mode": "customScheduled",
+     "dueAt": "2026-12-13T15:01:00.000Z",
+     "needsApproval": false,
+     "metadata": {
+      "facebook": {
+       "type": "story"
+      }
+     },
+     "assets": [
+      {
+       "image": {
+        "url": "https://raw.githubusercontent.com/lojafeirao/feirao-imagens/main/d/2026-12-13/anuncio-tarde.png"
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
+   "slot": "pergunta",
+   "titulo": "2026-12-13 20:00 pergunta",
+   "tipo": "story",
+   "pecas": [],
+   "hora": "20:00",
+   "entradas": {
+    "instagram": {
+     "channelId": "",
+     "schedulingType": "automatic",
+     "mode": "customScheduled",
+     "dueAt": "2026-12-13T20:00:00.000Z",
+     "needsApproval": false,
+     "metadata": {
+      "instagram": {
+       "type": "story",
+       "shouldShareToFeed": false
+      }
+     },
+     "assets": [
+      {
+       "image": {
+        "url": "https://raw.githubusercontent.com/lojafeirao/feirao-imagens/main/d/2026-12-13/pergunta.png"
+       }
+      }
+     ]
+    },
+    "facebook": {
+     "channelId": "",
+     "schedulingType": "automatic",
+     "mode": "customScheduled",
+     "dueAt": "2026-12-13T20:00:00.000Z",
+     "needsApproval": false,
+     "metadata": {
+      "facebook": {
+       "type": "story"
+      }
+     },
+     "assets": [
+      {
+       "image": {
+        "url": "https://raw.githubusercontent.com/lojafeirao/feirao-imagens/main/d/2026-12-13/pergunta.png"
+       }
+      }
+     ]
+    }
+   }
+  }
+ ]
+}
