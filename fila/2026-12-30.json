@@ -145,6 +145,118 @@
    }
   },
   {
+   "slot": "tarde",
+   "titulo": "2026-12-30 15:00 Quanto custa este look?",
+   "tipo": "reel",
+   "pecas": [
+    "FEI-0174-creme",
+    "FEI-0200-pastel",
+    "FEI-0131-camel",
+    "FEI-0070-camel"
+   ],
+   "hora": "15:00",
+   "entradas": {
+    "instagram": {
+     "channelId": "",
+     "schedulingType": "automatic",
+     "mode": "customScheduled",
+     "dueAt": "2026-12-30T15:00:00.000Z",
+     "needsApproval": false,
+     "metadata": {
+      "instagram": {
+       "type": "reel",
+       "shouldShareToFeed": true
+      }
+     },
+     "assets": [
+      {
+       "video": {
+        "url": "https://raw.githubusercontent.com/lojafeirao/feirao-imagens/main/d/2026-12-30/tarde.mp4",
+        "metadata": {
+         "thumbnailOffset": 0
+        }
+       }
+      }
+     ],
+     "text": "Quanto custa este look? Adivinha antes do fim.\n\nÉ o look desta manhã, peça a peça. Manda-nos mensagem com o teu tamanho e guardamos para ti.\n\nÁguas Santas: Rua Dom Afonso Henriques, 3350\nBaguim do Monte: Rua Estrelas de Baguim, 663\n\n#feirao #quantocusta #lookdodia #modainverno #aguassantas"
+    },
+    "facebook": {
+     "channelId": "",
+     "schedulingType": "automatic",
+     "mode": "customScheduled",
+     "dueAt": "2026-12-30T15:00:00.000Z",
+     "needsApproval": false,
+     "metadata": {
+      "facebook": {
+       "type": "post"
+      }
+     },
+     "assets": [
+      {
+       "video": {
+        "url": "https://raw.githubusercontent.com/lojafeirao/feirao-imagens/main/d/2026-12-30/tarde.mp4",
+        "metadata": {
+         "title": "Quanto custa este look?"
+        }
+       }
+      }
+     ],
+     "text": "Quanto custa este look? Adivinha antes do fim.\n\nÉ o look desta manhã, peça a peça. Manda-nos mensagem com o teu tamanho e guardamos para ti.\n\nÁguas Santas: Rua Dom Afonso Henriques, 3350\nBaguim do Monte: Rua Estrelas de Baguim, 663\n\n#feirao #quantocusta #lookdodia #modainverno #aguassantas"
+    }
+   }
+  },
+  {
+   "slot": "anuncio-tarde",
+   "titulo": "2026-12-30 15:01 anuncio-tarde",
+   "tipo": "story",
+   "pecas": [],
+   "hora": "15:01",
+   "entradas": {
+    "instagram": {
+     "channelId": "",
+     "schedulingType": "automatic",
+     "mode": "customScheduled",
+     "dueAt": "2026-12-30T15:01:00.000Z",
+     "needsApproval": false,
+     "metadata": {
+      "instagram": {
+       "type": "story",
+       "shouldShareToFeed": false
+      }
+     },
+     "assets": [
+      {
+       "video": {
+        "url": "https://raw.githubusercontent.com/lojafeirao/feirao-imagens/main/d/2026-12-30/anuncio-tarde.mp4",
+        "metadata": {
+         "thumbnailOffset": 0
+        }
+       }
+      }
+     ]
+    },
+    "facebook": {
+     "channelId": "",
+     "schedulingType": "automatic",
+     "mode": "customScheduled",
+     "dueAt": "2026-12-30T15:01:00.000Z",
+     "needsApproval": false,
+     "metadata": {
+      "facebook": {
+       "type": "story"
+      }
+     },
+     "assets": [
+      {
+       "video": {
+        "url": "https://raw.githubusercontent.com/lojafeirao/feirao-imagens/main/d/2026-12-30/anuncio-tarde.mp4"
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
    "slot": "pergunta",
    "titulo": "2026-12-30 20:00 pergunta",
    "tipo": "story",
