@@ -1,0 +1,296 @@
+{
+ "data": "2027-01-02",
+ "itens": [
+  {
+   "slot": "manha",
+   "titulo": "2027-01-02 09:30 Primeiro sábado do ano: conforto do princípio ao fim.",
+   "tipo": "carrossel",
+   "pecas": [
+    "FEI-0086-castanho-creme",
+    "FEI-0039-castanho",
+    "FEI-0005-castanho"
+   ],
+   "hora": "09:30",
+   "entradas": {
+    "instagram": {
+     "channelId": "",
+     "schedulingType": "automatic",
+     "mode": "customScheduled",
+     "dueAt": "2027-01-02T09:30:00.000Z",
+     "needsApproval": false,
+     "metadata": {
+      "instagram": {
+       "type": "post",
+       "shouldShareToFeed": true
+      }
+     },
+     "assets": [
+      {
+       "image": {
+        "url": "https://raw.githubusercontent.com/lojafeirao/feirao-imagens/main/d/2027-01-02/manha-01.png"
+       }
+      },
+      {
+       "image": {
+        "url": "https://raw.githubusercontent.com/lojafeirao/feirao-imagens/main/d/2027-01-02/manha-02.png"
+       }
+      },
+      {
+       "image": {
+        "url": "https://raw.githubusercontent.com/lojafeirao/feirao-imagens/main/d/2027-01-02/manha-03.png"
+       }
+      },
+      {
+       "image": {
+        "url": "https://raw.githubusercontent.com/lojafeirao/feirao-imagens/main/d/2027-01-02/manha-04.png"
+       }
+      }
+     ],
+     "text": "Primeiro sábado do ano, e o plano é estar confortável.\n\nA camisola castanha com corações creme custa 12,50 €. As calças castanhas de corte direito, 20 €, e os socos com pelo, 15 €. O look todo fica em 47,50 €.\n\nManda-nos mensagem com o teu tamanho e guardamos para ti.\n\nÁguas Santas: Rua Dom Afonso Henriques, 3350\nBaguim do Monte: Rua Estrelas de Baguim, 663\n\n#feirao #lookdodia #anonovo #modainverno #baguimdomonte"
+    },
+    "facebook": {
+     "channelId": "",
+     "schedulingType": "automatic",
+     "mode": "customScheduled",
+     "dueAt": "2027-01-02T09:30:00.000Z",
+     "needsApproval": false,
+     "metadata": {
+      "facebook": {
+       "type": "post"
+      }
+     },
+     "assets": [
+      {
+       "image": {
+        "url": "https://raw.githubusercontent.com/lojafeirao/feirao-imagens/main/d/2027-01-02/manha-01.png"
+       }
+      },
+      {
+       "image": {
+        "url": "https://raw.githubusercontent.com/lojafeirao/feirao-imagens/main/d/2027-01-02/manha-02.png"
+       }
+      },
+      {
+       "image": {
+        "url": "https://raw.githubusercontent.com/lojafeirao/feirao-imagens/main/d/2027-01-02/manha-03.png"
+       }
+      },
+      {
+       "image": {
+        "url": "https://raw.githubusercontent.com/lojafeirao/feirao-imagens/main/d/2027-01-02/manha-04.png"
+       }
+      }
+     ],
+     "text": "Primeiro sábado do ano, e o plano é estar confortável.\n\nA camisola castanha com corações creme custa 12,50 €. As calças castanhas de corte direito, 20 €, e os socos com pelo, 15 €. O look todo fica em 47,50 €.\n\nManda-nos mensagem com o teu tamanho e guardamos para ti.\n\nÁguas Santas: Rua Dom Afonso Henriques, 3350\nBaguim do Monte: Rua Estrelas de Baguim, 663\n\n#feirao #lookdodia #anonovo #modainverno #baguimdomonte"
+    }
+   }
+  },
+  {
+   "slot": "anuncio-manha",
+   "titulo": "2027-01-02 09:31 anuncio-manha",
+   "tipo": "story",
+   "pecas": [],
+   "hora": "09:31",
+   "entradas": {
+    "instagram": {
+     "channelId": "",
+     "schedulingType": "automatic",
+     "mode": "customScheduled",
+     "dueAt": "2027-01-02T09:31:00.000Z",
+     "needsApproval": false,
+     "metadata": {
+      "instagram": {
+       "type": "story",
+       "shouldShareToFeed": false
+      }
+     },
+     "assets": [
+      {
+       "image": {
+        "url": "https://raw.githubusercontent.com/lojafeirao/feirao-imagens/main/d/2027-01-02/anuncio-manha.png"
+       }
+      }
+     ]
+    },
+    "facebook": {
+     "channelId": "",
+     "schedulingType": "automatic",
+     "mode": "customScheduled",
+     "dueAt": "2027-01-02T09:31:00.000Z",
+     "needsApproval": false,
+     "metadata": {
+      "facebook": {
+       "type": "story"
+      }
+     },
+     "assets": [
+      {
+       "image": {
+        "url": "https://raw.githubusercontent.com/lojafeirao/feirao-imagens/main/d/2027-01-02/anuncio-manha.png"
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
+   "slot": "tarde",
+   "titulo": "2027-01-02 15:00 Quanto custa este look?",
+   "tipo": "reel",
+   "pecas": [
+    "FEI-0086-castanho-creme",
+    "FEI-0039-castanho",
+    "FEI-0005-castanho"
+   ],
+   "hora": "15:00",
+   "entradas": {
+    "instagram": {
+     "channelId": "",
+     "schedulingType": "automatic",
+     "mode": "customScheduled",
+     "dueAt": "2027-01-02T15:00:00.000Z",
+     "needsApproval": false,
+     "metadata": {
+      "instagram": {
+       "type": "reel",
+       "shouldShareToFeed": true
+      }
+     },
+     "assets": [
+      {
+       "video": {
+        "url": "https://raw.githubusercontent.com/lojafeirao/feirao-imagens/main/d/2027-01-02/tarde.mp4",
+        "metadata": {
+         "thumbnailOffset": 0
+        }
+       }
+      }
+     ],
+     "text": "Quanto custa este look? Adivinha antes do fim.\n\nÉ o look desta manhã, peça a peça. Manda-nos mensagem com o teu tamanho e guardamos para ti.\n\nÁguas Santas: Rua Dom Afonso Henriques, 3350\nBaguim do Monte: Rua Estrelas de Baguim, 663\n\n#feirao #quantocusta #lookdodia #modainverno #aguassantas"
+    },
+    "facebook": {
+     "channelId": "",
+     "schedulingType": "automatic",
+     "mode": "customScheduled",
+     "dueAt": "2027-01-02T15:00:00.000Z",
+     "needsApproval": false,
+     "metadata": {
+      "facebook": {
+       "type": "post"
+      }
+     },
+     "assets": [
+      {
+       "video": {
+        "url": "https://raw.githubusercontent.com/lojafeirao/feirao-imagens/main/d/2027-01-02/tarde.mp4",
+        "metadata": {
+         "title": "Quanto custa este look?"
+        }
+       }
+      }
+     ],
+     "text": "Quanto custa este look? Adivinha antes do fim.\n\nÉ o look desta manhã, peça a peça. Manda-nos mensagem com o teu tamanho e guardamos para ti.\n\nÁguas Santas: Rua Dom Afonso Henriques, 3350\nBaguim do Monte: Rua Estrelas de Baguim, 663\n\n#feirao #quantocusta #lookdodia #modainverno #aguassantas"
+    }
+   }
+  },
+  {
+   "slot": "anuncio-tarde",
+   "titulo": "2027-01-02 15:01 anuncio-tarde",
+   "tipo": "story",
+   "pecas": [],
+   "hora": "15:01",
+   "entradas": {
+    "instagram": {
+     "channelId": "",
+     "schedulingType": "automatic",
+     "mode": "customScheduled",
+     "dueAt": "2027-01-02T15:01:00.000Z",
+     "needsApproval": false,
+     "metadata": {
+      "instagram": {
+       "type": "story",
+       "shouldShareToFeed": false
+      }
+     },
+     "assets": [
+      {
+       "video": {
+        "url": "https://raw.githubusercontent.com/lojafeirao/feirao-imagens/main/d/2027-01-02/anuncio-tarde.mp4",
+        "metadata": {
+         "thumbnailOffset": 0
+        }
+       }
+      }
+     ]
+    },
+    "facebook": {
+     "channelId": "",
+     "schedulingType": "automatic",
+     "mode": "customScheduled",
+     "dueAt": "2027-01-02T15:01:00.000Z",
+     "needsApproval": false,
+     "metadata": {
+      "facebook": {
+       "type": "story"
+      }
+     },
+     "assets": [
+      {
+       "video": {
+        "url": "https://raw.githubusercontent.com/lojafeirao/feirao-imagens/main/d/2027-01-02/anuncio-tarde.mp4"
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
+   "slot": "pergunta",
+   "titulo": "2027-01-02 20:00 pergunta",
+   "tipo": "story",
+   "pecas": [],
+   "hora": "20:00",
+   "entradas": {
+    "instagram": {
+     "channelId": "",
+     "schedulingType": "automatic",
+     "mode": "customScheduled",
+     "dueAt": "2027-01-02T20:00:00.000Z",
+     "needsApproval": false,
+     "metadata": {
+      "instagram": {
+       "type": "story",
+       "shouldShareToFeed": false
+      }
+     },
+     "assets": [
+      {
+       "image": {
+        "url": "https://raw.githubusercontent.com/lojafeirao/feirao-imagens/main/d/2027-01-02/pergunta.png"
+       }
+      }
+     ]
+    },
+    "facebook": {
+     "channelId": "",
+     "schedulingType": "automatic",
+     "mode": "customScheduled",
+     "dueAt": "2027-01-02T20:00:00.000Z",
+     "needsApproval": false,
+     "metadata": {
+      "facebook": {
+       "type": "story"
+      }
+     },
+     "assets": [
+      {
+       "image": {
+        "url": "https://raw.githubusercontent.com/lojafeirao/feirao-imagens/main/d/2027-01-02/pergunta.png"
+       }
+      }
+     ]
+    }
+   }
+  }
+ ]
+}
