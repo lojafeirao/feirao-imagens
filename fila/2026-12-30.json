@@ -1,0 +1,196 @@
+{
+ "data": "2026-12-30",
+ "itens": [
+  {
+   "slot": "manha",
+   "titulo": "2026-12-30 09:30 Quentinho e sem esforço: o casaco teddy.",
+   "tipo": "carrossel",
+   "pecas": [
+    "FEI-0174-creme",
+    "FEI-0200-pastel",
+    "FEI-0131-camel",
+    "FEI-0070-camel"
+   ],
+   "hora": "09:30",
+   "entradas": {
+    "instagram": {
+     "channelId": "",
+     "schedulingType": "automatic",
+     "mode": "customScheduled",
+     "dueAt": "2026-12-30T09:30:00.000Z",
+     "needsApproval": false,
+     "metadata": {
+      "instagram": {
+       "type": "post",
+       "shouldShareToFeed": true
+      }
+     },
+     "assets": [
+      {
+       "image": {
+        "url": "https://raw.githubusercontent.com/lojafeirao/feirao-imagens/main/d/2026-12-30/manha-01.png"
+       }
+      },
+      {
+       "image": {
+        "url": "https://raw.githubusercontent.com/lojafeirao/feirao-imagens/main/d/2026-12-30/manha-02.png"
+       }
+      },
+      {
+       "image": {
+        "url": "https://raw.githubusercontent.com/lojafeirao/feirao-imagens/main/d/2026-12-30/manha-03.png"
+       }
+      },
+      {
+       "image": {
+        "url": "https://raw.githubusercontent.com/lojafeirao/feirao-imagens/main/d/2026-12-30/manha-04.png"
+       }
+      },
+      {
+       "image": {
+        "url": "https://raw.githubusercontent.com/lojafeirao/feirao-imagens/main/d/2026-12-30/manha-05.png"
+       }
+      }
+     ],
+     "text": "Para estes dias entre festas: quentinho e sem esforço.\n\nO casaco teddy creme custa 20 €. A camisola felpuda de borbotos pastel, 12,50 €. As calças camel são do conjunto de malha, a 25 € o conjunto, e os botins camel custam 22,50 €.\n\nManda-nos mensagem com o teu tamanho e guardamos para ti.\n\nÁguas Santas: Rua Dom Afonso Henriques, 3350\nBaguim do Monte: Rua Estrelas de Baguim, 663\n\n#feirao #lookdodia #casacoteddy #modainverno #aguassantas"
+    },
+    "facebook": {
+     "channelId": "",
+     "schedulingType": "automatic",
+     "mode": "customScheduled",
+     "dueAt": "2026-12-30T09:30:00.000Z",
+     "needsApproval": false,
+     "metadata": {
+      "facebook": {
+       "type": "post"
+      }
+     },
+     "assets": [
+      {
+       "image": {
+        "url": "https://raw.githubusercontent.com/lojafeirao/feirao-imagens/main/d/2026-12-30/manha-01.png"
+       }
+      },
+      {
+       "image": {
+        "url": "https://raw.githubusercontent.com/lojafeirao/feirao-imagens/main/d/2026-12-30/manha-02.png"
+       }
+      },
+      {
+       "image": {
+        "url": "https://raw.githubusercontent.com/lojafeirao/feirao-imagens/main/d/2026-12-30/manha-03.png"
+       }
+      },
+      {
+       "image": {
+        "url": "https://raw.githubusercontent.com/lojafeirao/feirao-imagens/main/d/2026-12-30/manha-04.png"
+       }
+      },
+      {
+       "image": {
+        "url": "https://raw.githubusercontent.com/lojafeirao/feirao-imagens/main/d/2026-12-30/manha-05.png"
+       }
+      }
+     ],
+     "text": "Para estes dias entre festas: quentinho e sem esforço.\n\nO casaco teddy creme custa 20 €. A camisola felpuda de borbotos pastel, 12,50 €. As calças camel são do conjunto de malha, a 25 € o conjunto, e os botins camel custam 22,50 €.\n\nManda-nos mensagem com o teu tamanho e guardamos para ti.\n\nÁguas Santas: Rua Dom Afonso Henriques, 3350\nBaguim do Monte: Rua Estrelas de Baguim, 663\n\n#feirao #lookdodia #casacoteddy #modainverno #aguassantas"
+    }
+   }
+  },
+  {
+   "slot": "anuncio-manha",
+   "titulo": "2026-12-30 09:31 anuncio-manha",
+   "tipo": "story",
+   "pecas": [],
+   "hora": "09:31",
+   "entradas": {
+    "instagram": {
+     "channelId": "",
+     "schedulingType": "automatic",
+     "mode": "customScheduled",
+     "dueAt": "2026-12-30T09:31:00.000Z",
+     "needsApproval": false,
+     "metadata": {
+      "instagram": {
+       "type": "story",
+       "shouldShareToFeed": false
+      }
+     },
+     "assets": [
+      {
+       "image": {
+        "url": "https://raw.githubusercontent.com/lojafeirao/feirao-imagens/main/d/2026-12-30/anuncio-manha.png"
+       }
+      }
+     ]
+    },
+    "facebook": {
+     "channelId": "",
+     "schedulingType": "automatic",
+     "mode": "customScheduled",
+     "dueAt": "2026-12-30T09:31:00.000Z",
+     "needsApproval": false,
+     "metadata": {
+      "facebook": {
+       "type": "story"
+      }
+     },
+     "assets": [
+      {
+       "image": {
+        "url": "https://raw.githubusercontent.com/lojafeirao/feirao-imagens/main/d/2026-12-30/anuncio-manha.png"
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
+   "slot": "pergunta",
+   "titulo": "2026-12-30 20:00 pergunta",
+   "tipo": "story",
+   "pecas": [],
+   "hora": "20:00",
+   "entradas": {
+    "instagram": {
+     "channelId": "",
+     "schedulingType": "automatic",
+     "mode": "customScheduled",
+     "dueAt": "2026-12-30T20:00:00.000Z",
+     "needsApproval": false,
+     "metadata": {
+      "instagram": {
+       "type": "story",
+       "shouldShareToFeed": false
+      }
+     },
+     "assets": [
+      {
+       "image": {
+        "url": "https://raw.githubusercontent.com/lojafeirao/feirao-imagens/main/d/2026-12-30/pergunta.png"
+       }
+      }
+     ]
+    },
+    "facebook": {
+     "channelId": "",
+     "schedulingType": "automatic",
+     "mode": "customScheduled",
+     "dueAt": "2026-12-30T20:00:00.000Z",
+     "needsApproval": false,
+     "metadata": {
+      "facebook": {
+       "type": "story"
+      }
+     },
+     "assets": [
+      {
+       "image": {
+        "url": "https://raw.githubusercontent.com/lojafeirao/feirao-imagens/main/d/2026-12-30/pergunta.png"
+       }
+      }
+     ]
+    }
+   }
+  }
+ ]
+}
