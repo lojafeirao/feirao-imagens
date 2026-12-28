@@ -146,14 +146,9 @@
   },
   {
    "slot": "tarde",
-   "titulo": "2026-12-30 15:00 Quanto custa este look?",
+   "titulo": "2026-12-30 15:00 Guardamos para ti: como funciona",
    "tipo": "reel",
-   "pecas": [
-    "FEI-0174-creme",
-    "FEI-0200-pastel",
-    "FEI-0131-camel",
-    "FEI-0070-camel"
-   ],
+   "pecas": [],
    "hora": "15:00",
    "entradas": {
     "instagram": {
@@ -178,7 +173,7 @@
        }
       }
      ],
-     "text": "Quanto custa este look? Adivinha antes do fim.\n\nÉ o look desta manhã, peça a peça. Manda-nos mensagem com o teu tamanho e guardamos para ti.\n\nÁguas Santas: Rua Dom Afonso Henriques, 3350\nBaguim do Monte: Rua Estrelas de Baguim, 663\n\n#feirao #quantocusta #lookdodia #modainverno #aguassantas"
+     "text": "Viste uma peça aqui e não queres ficar sem ela?\n\nÉ simples: manda-nos mensagem com a peça e o teu tamanho. Nós guardamos para ti na loja que preferires, e depois é só passar e levar.\n\nÁguas Santas: Rua Dom Afonso Henriques, 3350\nBaguim do Monte: Rua Estrelas de Baguim, 663\n\n#feirao #guardamosparati #aguassantas #baguimdomonte #maia"
     },
     "facebook": {
      "channelId": "",
@@ -196,12 +191,12 @@
        "video": {
         "url": "https://raw.githubusercontent.com/lojafeirao/feirao-imagens/main/d/2026-12-30/tarde.mp4",
         "metadata": {
-         "title": "Quanto custa este look?"
+         "title": "Guardamos para ti: como funciona"
         }
        }
       }
      ],
-     "text": "Quanto custa este look? Adivinha antes do fim.\n\nÉ o look desta manhã, peça a peça. Manda-nos mensagem com o teu tamanho e guardamos para ti.\n\nÁguas Santas: Rua Dom Afonso Henriques, 3350\nBaguim do Monte: Rua Estrelas de Baguim, 663\n\n#feirao #quantocusta #lookdodia #modainverno #aguassantas"
+     "text": "Viste uma peça aqui e não queres ficar sem ela?\n\nÉ simples: manda-nos mensagem com a peça e o teu tamanho. Nós guardamos para ti na loja que preferires, e depois é só passar e levar.\n\nÁguas Santas: Rua Dom Afonso Henriques, 3350\nBaguim do Monte: Rua Estrelas de Baguim, 663\n\n#feirao #guardamosparati #aguassantas #baguimdomonte #maia"
     }
    }
   },
