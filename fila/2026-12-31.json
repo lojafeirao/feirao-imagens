@@ -239,6 +239,113 @@
      ]
     }
    }
+  },
+  {
+   "slot": "noite",
+   "titulo": "2026-12-31 20:00 Feliz 2027: viciados há 27 anos",
+   "tipo": "reel",
+   "pecas": [],
+   "hora": "20:00",
+   "entradas": {
+    "instagram": {
+     "channelId": "",
+     "schedulingType": "automatic",
+     "mode": "customScheduled",
+     "dueAt": "2026-12-31T20:00:00.000Z",
+     "needsApproval": false,
+     "metadata": {
+      "instagram": {
+       "type": "reel",
+       "shouldShareToFeed": true
+      }
+     },
+     "assets": [
+      {
+       "video": {
+        "url": "https://raw.githubusercontent.com/lojafeirao/feirao-imagens/main/d/2026-12-31/noite.mp4",
+        "metadata": {
+         "thumbnailOffset": 27000
+        }
+       }
+      }
+     ],
+     "text": "Viciados em preços baixos há 27 anos. E 2027 chega com o mesmo número: coincidência? Achamos que não.\n\nEste ano vais prometer muita coisa. A melhor decisão é fácil: vestires-te no Feirão.\n\nFeliz 2027!\n\nÁguas Santas: Rua Dom Afonso Henriques, 3350\nBaguim do Monte: Rua Estrelas de Baguim, 663\n\n#feirao #feliz2027 #viciadosemprecosbaixos #bomano #aguassantas"
+    },
+    "facebook": {
+     "channelId": "",
+     "schedulingType": "automatic",
+     "mode": "customScheduled",
+     "dueAt": "2026-12-31T20:00:00.000Z",
+     "needsApproval": false,
+     "metadata": {
+      "facebook": {
+       "type": "post"
+      }
+     },
+     "assets": [
+      {
+       "video": {
+        "url": "https://raw.githubusercontent.com/lojafeirao/feirao-imagens/main/d/2026-12-31/noite.mp4",
+        "metadata": {
+         "title": "Feliz 2027: viciados há 27 anos"
+        }
+       }
+      }
+     ],
+     "text": "Viciados em preços baixos há 27 anos. E 2027 chega com o mesmo número: coincidência? Achamos que não.\n\nEste ano vais prometer muita coisa. A melhor decisão é fácil: vestires-te no Feirão.\n\nFeliz 2027!\n\nÁguas Santas: Rua Dom Afonso Henriques, 3350\nBaguim do Monte: Rua Estrelas de Baguim, 663\n\n#feirao #feliz2027 #viciadosemprecosbaixos #bomano #aguassantas"
+    }
+   }
+  },
+  {
+   "slot": "anuncio-noite",
+   "titulo": "2026-12-31 20:01 anuncio-noite",
+   "tipo": "story",
+   "pecas": [],
+   "hora": "20:01",
+   "entradas": {
+    "instagram": {
+     "channelId": "",
+     "schedulingType": "automatic",
+     "mode": "customScheduled",
+     "dueAt": "2026-12-31T20:01:00.000Z",
+     "needsApproval": false,
+     "metadata": {
+      "instagram": {
+       "type": "story",
+       "shouldShareToFeed": false
+      }
+     },
+     "assets": [
+      {
+       "video": {
+        "url": "https://raw.githubusercontent.com/lojafeirao/feirao-imagens/main/d/2026-12-31/anuncio-noite.mp4",
+        "metadata": {
+         "thumbnailOffset": 0
+        }
+       }
+      }
+     ]
+    },
+    "facebook": {
+     "channelId": "",
+     "schedulingType": "automatic",
+     "mode": "customScheduled",
+     "dueAt": "2026-12-31T20:01:00.000Z",
+     "needsApproval": false,
+     "metadata": {
+      "facebook": {
+       "type": "story"
+      }
+     },
+     "assets": [
+      {
+       "video": {
+        "url": "https://raw.githubusercontent.com/lojafeirao/feirao-imagens/main/d/2026-12-31/anuncio-noite.mp4"
+       }
+      }
+     ]
+    }
+   }
   }
  ]
 }
