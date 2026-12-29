@@ -134,6 +134,118 @@
    }
   },
   {
+   "slot": "tarde",
+   "titulo": "2027-01-02 15:00 Com 50 €, o que levas do Feirão?",
+   "tipo": "reel",
+   "pecas": [
+    "FEI-0126-camel",
+    "FEI-0149-bege",
+    "FEI-0057-taupe",
+    "FEI-0152-bege"
+   ],
+   "hora": "15:00",
+   "entradas": {
+    "instagram": {
+     "channelId": "",
+     "schedulingType": "automatic",
+     "mode": "customScheduled",
+     "dueAt": "2027-01-02T15:00:00.000Z",
+     "needsApproval": false,
+     "metadata": {
+      "instagram": {
+       "type": "reel",
+       "shouldShareToFeed": true
+      }
+     },
+     "assets": [
+      {
+       "video": {
+        "url": "https://raw.githubusercontent.com/lojafeirao/feirao-imagens/main/d/2027-01-02/tarde.mp4",
+        "metadata": {
+         "thumbnailOffset": 0
+        }
+       }
+      }
+     ],
+     "text": "Com 50 €, o que levas do Feirão?\n\nCamisola entrançada, 15 €\nTénis com brilhantes, 14,90 €\nMala de ombro, 15 €\nChinelos quentinhos, 5 €\n\nTotal: 49,90 €. E ainda sobram 10 cêntimos.\n\nManda-nos mensagem com o teu tamanho e guardamos para ti.\n\nÁguas Santas: Rua Dom Afonso Henriques, 3350\nBaguim do Monte: Rua Estrelas de Baguim, 663\n\n#feirao #viciadosemprecosbaixos #modainverno #aguassantas #baguimdomonte"
+    },
+    "facebook": {
+     "channelId": "",
+     "schedulingType": "automatic",
+     "mode": "customScheduled",
+     "dueAt": "2027-01-02T15:00:00.000Z",
+     "needsApproval": false,
+     "metadata": {
+      "facebook": {
+       "type": "post"
+      }
+     },
+     "assets": [
+      {
+       "video": {
+        "url": "https://raw.githubusercontent.com/lojafeirao/feirao-imagens/main/d/2027-01-02/tarde.mp4",
+        "metadata": {
+         "title": "Com 50 €, o que levas do Feirão?"
+        }
+       }
+      }
+     ],
+     "text": "Com 50 €, o que levas do Feirão?\n\nCamisola entrançada, 15 €\nTénis com brilhantes, 14,90 €\nMala de ombro, 15 €\nChinelos quentinhos, 5 €\n\nTotal: 49,90 €. E ainda sobram 10 cêntimos.\n\nManda-nos mensagem com o teu tamanho e guardamos para ti.\n\nÁguas Santas: Rua Dom Afonso Henriques, 3350\nBaguim do Monte: Rua Estrelas de Baguim, 663\n\n#feirao #viciadosemprecosbaixos #modainverno #aguassantas #baguimdomonte"
+    }
+   }
+  },
+  {
+   "slot": "anuncio-tarde",
+   "titulo": "2027-01-02 15:01 anuncio-tarde",
+   "tipo": "story",
+   "pecas": [],
+   "hora": "15:01",
+   "entradas": {
+    "instagram": {
+     "channelId": "",
+     "schedulingType": "automatic",
+     "mode": "customScheduled",
+     "dueAt": "2027-01-02T15:01:00.000Z",
+     "needsApproval": false,
+     "metadata": {
+      "instagram": {
+       "type": "story",
+       "shouldShareToFeed": false
+      }
+     },
+     "assets": [
+      {
+       "video": {
+        "url": "https://raw.githubusercontent.com/lojafeirao/feirao-imagens/main/d/2027-01-02/anuncio-tarde.mp4",
+        "metadata": {
+         "thumbnailOffset": 0
+        }
+       }
+      }
+     ]
+    },
+    "facebook": {
+     "channelId": "",
+     "schedulingType": "automatic",
+     "mode": "customScheduled",
+     "dueAt": "2027-01-02T15:01:00.000Z",
+     "needsApproval": false,
+     "metadata": {
+      "facebook": {
+       "type": "story"
+      }
+     },
+     "assets": [
+      {
+       "video": {
+        "url": "https://raw.githubusercontent.com/lojafeirao/feirao-imagens/main/d/2027-01-02/anuncio-tarde.mp4"
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
    "slot": "pergunta",
    "titulo": "2027-01-02 20:00 pergunta",
    "tipo": "story",
