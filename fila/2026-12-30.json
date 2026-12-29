@@ -148,7 +148,9 @@
    "slot": "tarde",
    "titulo": "2026-12-30 15:00 Guardamos para ti: como funciona",
    "tipo": "reel",
-   "pecas": [],
+   "pecas": [
+    "FEI-0129-azul"
+   ],
    "hora": "15:00",
    "entradas": {
     "instagram": {
@@ -245,6 +247,118 @@
       {
        "video": {
         "url": "https://raw.githubusercontent.com/lojafeirao/feirao-imagens/main/d/2026-12-30/anuncio-tarde.mp4"
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
+   "slot": "noite",
+   "titulo": "2026-12-30 18:30 Qual levavas? Quatro casacos a 15 €",
+   "tipo": "reel",
+   "pecas": [
+    "FEI-0117-preto-cinzento",
+    "FEI-0118-cru-dourado",
+    "FEI-0119-cru-camel",
+    "FEI-0120-preto-branco"
+   ],
+   "hora": "18:30",
+   "entradas": {
+    "instagram": {
+     "channelId": "",
+     "schedulingType": "automatic",
+     "mode": "customScheduled",
+     "dueAt": "2026-12-30T18:30:00.000Z",
+     "needsApproval": false,
+     "metadata": {
+      "instagram": {
+       "type": "reel",
+       "shouldShareToFeed": true
+      }
+     },
+     "assets": [
+      {
+       "video": {
+        "url": "https://raw.githubusercontent.com/lojafeirao/feirao-imagens/main/d/2026-12-30/noite.mp4",
+        "metadata": {
+         "thumbnailOffset": 0
+        }
+       }
+      }
+     ],
+     "text": "Quatro casacos de malha, todos a 15 €. Só podes levar um: qual levavas?\n\n1. Preto e cinzento, aos quadrados\n2. Creme e dourado\n3. Creme, com losangos camel\n4. Preto e branco, de gola felpuda\n\nDiz-nos o número nos comentários. Se quiseres mesmo levá-lo, manda-nos mensagem com o teu tamanho e guardamos para ti.\n\nÁguas Santas: Rua Dom Afonso Henriques, 3350\nBaguim do Monte: Rua Estrelas de Baguim, 663\n\n#feirao #quallevavas #casacosdemalha #modainverno #aguassantas"
+    },
+    "facebook": {
+     "channelId": "",
+     "schedulingType": "automatic",
+     "mode": "customScheduled",
+     "dueAt": "2026-12-30T18:30:00.000Z",
+     "needsApproval": false,
+     "metadata": {
+      "facebook": {
+       "type": "post"
+      }
+     },
+     "assets": [
+      {
+       "video": {
+        "url": "https://raw.githubusercontent.com/lojafeirao/feirao-imagens/main/d/2026-12-30/noite.mp4",
+        "metadata": {
+         "title": "Qual levavas? Quatro casacos a 15 €"
+        }
+       }
+      }
+     ],
+     "text": "Quatro casacos de malha, todos a 15 €. Só podes levar um: qual levavas?\n\n1. Preto e cinzento, aos quadrados\n2. Creme e dourado\n3. Creme, com losangos camel\n4. Preto e branco, de gola felpuda\n\nDiz-nos o número nos comentários. Se quiseres mesmo levá-lo, manda-nos mensagem com o teu tamanho e guardamos para ti.\n\nÁguas Santas: Rua Dom Afonso Henriques, 3350\nBaguim do Monte: Rua Estrelas de Baguim, 663\n\n#feirao #quallevavas #casacosdemalha #modainverno #aguassantas"
+    }
+   }
+  },
+  {
+   "slot": "anuncio-noite",
+   "titulo": "2026-12-30 18:31 anuncio-noite",
+   "tipo": "story",
+   "pecas": [],
+   "hora": "18:31",
+   "entradas": {
+    "instagram": {
+     "channelId": "",
+     "schedulingType": "automatic",
+     "mode": "customScheduled",
+     "dueAt": "2026-12-30T18:31:00.000Z",
+     "needsApproval": false,
+     "metadata": {
+      "instagram": {
+       "type": "story",
+       "shouldShareToFeed": false
+      }
+     },
+     "assets": [
+      {
+       "video": {
+        "url": "https://raw.githubusercontent.com/lojafeirao/feirao-imagens/main/d/2026-12-30/anuncio-noite.mp4",
+        "metadata": {
+         "thumbnailOffset": 0
+        }
+       }
+      }
+     ]
+    },
+    "facebook": {
+     "channelId": "",
+     "schedulingType": "automatic",
+     "mode": "customScheduled",
+     "dueAt": "2026-12-30T18:31:00.000Z",
+     "needsApproval": false,
+     "metadata": {
+      "facebook": {
+       "type": "story"
+      }
+     },
+     "assets": [
+      {
+       "video": {
+        "url": "https://raw.githubusercontent.com/lojafeirao/feirao-imagens/main/d/2026-12-30/anuncio-noite.mp4"
        }
       }
      ]
